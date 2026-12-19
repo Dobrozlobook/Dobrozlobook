@@ -13,7 +13,7 @@ Python-разработчик, AI-автоматизация. Делаю сис�
 ## Репозитории
 
 - [portfolio-cases](https://github.com/Dobrozlobook/portfolio-cases): описания пяти проектов (один из них демо на тестовых данных), без клиентского кода и данных
-- automation-templates: шаблоны решений на синтетических данных, в работе
+- [automation-templates](https://github.com/Dobrozlobook/automation-templates): шаблоны решений на синтетических данных. Готов первый: расчётное ядро по Excel-актам (Python, pandas, pytest, 11 тестов)
 
 ## Принцип
 
